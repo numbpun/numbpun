@@ -1,88 +1,56 @@
-<div align="center">
-  <img src="./assets/name-bugfix-terminal.svg" width="100%" alt="Animated retro terminal typing Uddhav Jain, showing a red squiggly bug underline, then fixing it" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark-v7.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light-v7.svg" />
+  <img alt="Uddhav Jain — DevOps at SIG, Infra, SRE and ADLC" src="./assets/header-dark-v7.svg" width="100%" />
+</picture>
 
-<div align="center">
+**DevOps Engineer, MMA Team @ SIG** · Drexel CS '27 · Philadelphia / Remote · **[AMD ROCm Certified Associate](https://www.credly.com/badges/dde3047f-f728-488a-bb59-cecf7514c375/linked_in_profile)** · [Email](mailto:uddhavjain04@gmail.com) · [LinkedIn](https://linkedin.com/in/uddhavjain)
 
-`systems student` · `Drexel CS` · `Philadelphia` · `building by debugging`
+---
 
-</div>
+### Shipped Systems
 
-<p align="center">
-  <a href="https://github.com/numbpun?tab=repositories">
-    <img src="https://img.shields.io/badge/repos-open%20the%20source-050505?style=for-the-badge&labelColor=050505&color=39FF14" alt="Open repositories" />
-  </a>
-  <a href="https://github.com/numbpun/db_scratch">
-    <img src="https://img.shields.io/badge/current-db_scratch-050505?style=for-the-badge&labelColor=050505&color=00E5FF" alt="Current project: db_scratch" />
-  </a>
-  <a href="https://github.com/numbpun/go_learn">
-    <img src="https://img.shields.io/badge/learning-Go-050505?style=for-the-badge&labelColor=050505&color=FF3B57" alt="Learning Go" />
-  </a>
-</p>
+| Repository | Scope | Invariant & Evidence | Stack |
+| --- | --- | --- | --- |
+| **[AgentOS](https://github.com/numbpun/agentos)** | Solo | Hierarchical execution trace, deterministic routing, HITL approval gates, [6 Nix flakes](https://github.com/numbpun/agentos/tree/main/environments) + [7 architecture docs](https://github.com/numbpun/agentos/tree/main/docs). | Next.js, Node, Nix, Ollama |
+| **[quadlet-tailscale-relay](https://github.com/numbpun/quadlet-tailscale-relay)** | Solo | Tailscale-isolated rootless Podman + systemd Quadlet, mode-600 secrets, `ffprobe` validation, **34 relay unit tests** ([`relay/tests`](https://github.com/numbpun/quadlet-tailscale-relay/tree/main/relay/tests), [`sendtv-relay.container`](https://github.com/numbpun/quadlet-tailscale-relay/blob/main/deploy/sendtv-relay.container)). | Python `aiohttp`, Podman, Quadlet, Tailscale |
+| **[mcp-calendar-guard](https://github.com/numbpun/mcp-calendar-guard)** | Solo | Blocks unapproved external writes behind remote-auth MCP, dry-run gates ([`CALENDAR_SAFETY.md`](https://github.com/numbpun/mcp-calendar-guard/blob/main/docs/CALENDAR_SAFETY.md)), and [`AGENT_CONTRACTS.md`](https://github.com/numbpun/mcp-calendar-guard/blob/main/docs/AGENT_CONTRACTS.md) — 12 specs, `Dockerfile` + `fly.toml`. | Node, Docker, Fly.io, MCP |
+| **[VocalStars](https://github.com/xlz1047/VocalStars)** | Team · Eval & Infra | Multi-container Docker Compose stack backed by **12 evaluation & contract reports** (`H0–H4.5` pipeline contracts, `N0–N4` NanoPitch tests). | Python, Docker Compose |
 
-<img src="./assets/neon-divider.svg" width="100%" alt="" />
+<br />
 
-### About
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/adlc-workflow-v7-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/adlc-workflow-v7-light.svg" />
+  <img alt="2-track ADLC workflow: Plan with mattpocock/skills and Build and Gate with pstack" src="./assets/adlc-workflow-v7-dark.svg" width="100%" />
+</picture>
 
-```ts
-const uddhav = {
-  school: "Drexel University",
-  mode: "systems student",
-  interests: ["databases", "Go", "debugging", "developer tools", "audio experiments"],
-  currently: ["building db_scratch", "learning Go by testing", "making rough ideas runnable"],
-  style: "minimal, retro, black terminal, neon edges",
-};
-```
+<p align="center"><sub>Workflow templates: <a href="https://github.com/mattpocock/skills"><code>mattpocock/skills</code></a> (spec &amp; tracer-bullet slicing) + <a href="https://github.com/painhardcore/pstack"><code>pstack</code></a> (TDD, unslop &amp; runtime proof).</sub></p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=39FF14" alt="Python" />
-  <img src="https://img.shields.io/badge/Go-050505?style=for-the-badge&logo=go&logoColor=00E5FF" alt="Go" />
-  <img src="https://img.shields.io/badge/TypeScript-050505?style=for-the-badge&logo=typescript&logoColor=00E5FF" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-050505?style=for-the-badge&logo=javascript&logoColor=F8F8F2" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQLite-050505?style=for-the-badge&logo=sqlite&logoColor=39FF14" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Git-050505?style=for-the-badge&logo=git&logoColor=FF3B57" alt="Git" />
-</p>
+### Experience *(employer & research work; private code)*
 
-<img src="./assets/neon-divider.svg" width="100%" alt="" />
+- **SIG — Susquehanna International Group (DevOps Engineer, MMA Team · Current):** Production monitoring, job scheduling, VCS, administration, and release automation (`Nagios`, `Tidal`, `GitLab`, `Perforce`, `Octopus Deploy`).
+- **Revancer (Co-op · Software & DevOps, 2024):** Centralized logging across **50+ K3s microservices** (Fluent Bit + NFS + Grafana); Trivy/Syft CI gates (**217 CVEs blocked** pre-deploy); Go YAML validator → Kafka → Node-RED.
+- **PECO / Exelon (Co-op · Data Engineer, 2025):** Rebuilt tariff-simulation ETL in Azure Data Factory (**20M+ records, 95% faster** across 3 environments); Streamlit self-service tool (**−85%** ad-hoc requests).
+- **EESI Lab (Research Assistant, 2023–24):** Automated SLURM/HPC preprocessing for **4,000 genomic datasets** (**2h → 36m**; **96.31%** species-ID accuracy).
 
-### Repositories
+### Currently Exploring
 
-| Signal | Repository | Why it matters |
-| --- | --- | --- |
-| Storage engine | [db_scratch](https://github.com/numbpun/db_scratch) | Building a database from scratch to learn what happens below SQL-shaped abstractions. |
-| Language reps | [go_learn](https://github.com/numbpun/go_learn) | Small Go tests and exercises, focused on learning the language by forcing it to prove behavior. |
-| Audio systems | [NanoPitch-ClassLeaderboard](https://github.com/numbpun/NanoPitch-ClassLeaderboard) | Pitch tracking, browser-facing model behavior, evaluation metrics, and leaderboard workflow. |
-| Text tools | [Email-Stegano](https://github.com/numbpun/Email-Stegano) | A Python CLI for hiding and recovering messages in email-style text. |
-| Web product | [cs375-cardwise](https://github.com/numbpun/cs375-cardwise) | TypeScript course project with product constraints and front-end practice. |
-| Browser experiment | [Snakes-and-Beats](https://github.com/numbpun/Snakes-and-Beats) | Interactive app experiment with a playful input/output loop. |
+- **Agent Safety & Shared Context:** RBAC policies for autonomous agents, least-privilege MCP guardrails, and `pgvector` shared team context.
+- **AI Home Lab:** Self-hosted GPU lab running local inference and **Wan2.2** video-editing workflows *(private repo)*.
+- **Certifications:** **[AMD ROCm Certified Associate](https://www.credly.com/badges/dde3047f-f728-488a-bb59-cecf7514c375/linked_in_profile)** *(AMD · Aug 2026 – Aug 2028)* · GCP Certification *(in progress)*.
 
-### Build log
+### Stack & Agentic Tooling
 
-| Now | Next |
-| --- | --- |
-| Working through database internals | Make the storage/query path easier to read and test |
-| Learning Go with small proofs | Turn practice into clearer examples |
-| Cleaning up project READMEs | Make each repo easier to open, run, and judge quickly |
-
-<img src="./assets/neon-divider.svg" width="100%" alt="" />
-
-### Commit trace
+- **Infra & Ops:** Kubernetes / K3s, Podman (rootless + Quadlet), Docker, Linux / systemd, Nix flakes, Tailscale, SLURM, Nagios, Tidal, GitLab, Perforce, Octopus Deploy
+- **Security & Observability:** Trivy, Syft, `gitleaks`, Fluent Bit, Grafana
+- **Languages & Data:** Go, Python, TypeScript / Node.js, SQL, Kafka, Azure Data Factory
+- **Agentic Orchestration:** Orca, Herdr · **Execution:** Claude Code, Codex, Devin, Antigravity · **Protocols:** MCP
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=numbpun&bg_color=050505&color=F8F8F2&line=39FF14&point=FF3B57&area=true&area_color=00E5FF&hide_border=true&custom_title=commit%20trace" width="100%" alt="numbpun GitHub contribution activity graph" />
+  <img src="./assets/swarm-agents.jpg" width="300" alt="Pixel-art swarm of golden critters around blue clawfoot tubs with music equals abc bubble" />
+  <br />
+  <sub><em>Fig. 1 — Keeping the swarm scoped, traced, and out of prod. <code>♪ = abc</code></em></sub>
 </p>
 
-<p align="center">
-  <img width="430" src="https://github-readme-stats.vercel.app/api?username=numbpun&show_icons=true&hide_border=true&bg_color=050505&title_color=39FF14&text_color=F8F8F2&icon_color=00E5FF&ring_color=FF3B57" alt="numbpun GitHub stats" />
-  <img width="330" src="https://github-readme-stats.vercel.app/api/top-langs/?username=numbpun&layout=compact&hide_border=true&bg_color=050505&title_color=39FF14&text_color=F8F8F2" alt="numbpun top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=numbpun&hide_border=true&background=050505&ring=39FF14&fire=FF3B57&currStreakLabel=00E5FF&sideLabels=F8F8F2&currStreakNum=F8F8F2&sideNums=F8F8F2&dates=808080" alt="numbpun GitHub streak stats" />
-</p>
-
-<div align="center">
-
-`if it breaks, trace it`
-
-</div>
+<p align="center"><sub>Looking for the editorial / lab version? <a href="./README.atelier.md">Field Notes →</a></sub></p>

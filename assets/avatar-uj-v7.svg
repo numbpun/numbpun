@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="UJ geometric monogram">
+  <!-- Full-bleed royal navy canvas; crisp from 16px favicon to 400px avatar -->
+  <rect width="400" height="400" fill="#0B1F52"/>
+  <!-- Clean non-overlapping UJ ligature: optical left caps aligned at x=97 -->
+  <g fill="none" stroke="#F4F7FC" stroke-width="46" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- U bowl -->
+    <path d="M120 118 L120 206 C120 242 146 264 184 264 C206 264 224 256 236 242"/>
+    <!-- J spine + hook (no double-back; top cap at y=117) -->
+    <path d="M236 140 L236 250 C236 290 208 314 164 314 L120 314"/>
+  </g>
+  <!-- Single restrained champagne-gold colophon dot with crisp breathing room -->
+  <rect x="266" y="70" width="34" height="34" fill="#D4AF5E"/>
+</svg>
