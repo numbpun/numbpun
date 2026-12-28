@@ -61,3 +61,4 @@ langs/data: go, python, typescript, sql, kafka, azure data factory
 ```
 
 <p align="center"><sub><i>if it breaks, check the logs. if it multiplies, check its RBAC.</i></sub></p>
+<p align="center"><sub>avatar via <a href="https://pin.it/3AUyyRV4X">let's go sano (<code>arafat1721rahman</code>)</a> on Pinterest</sub></p>
