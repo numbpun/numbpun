@@ -15,12 +15,12 @@
   <!-- Equalized Track 1 connectors (gaps = exactly 41px each: 352->393 and 637->678) -->
   <line x1="352" y1="89" x2="390" y2="89" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
   <line x1="637" y1="89" x2="675" y2="89" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
-  <!-- Continuous hand-off connector Track 1 (tickets center x=800) -> Track 2 (tdd center x=202) -->
-  <path d="M 800 118 L 800 143 L 202 143 L 202 165" fill="none" stroke="#60A5FA" stroke-width="1.6" marker-end="url(#arB7)"/>
-  <!-- Track 2 connectors (gaps = 34px each) -->
-  <line x1="296" y1="197" x2="327" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
-  <line x1="510" y1="197" x2="541" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
-  <line x1="724" y1="197" x2="755" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
+  <!-- Continuous hand-off connector Track 1 (tickets center x=800) -> Track 2 (tdd center x=197) -->
+  <path d="M 800 118 L 800 143 L 197 143 L 197 165" fill="none" stroke="#60A5FA" stroke-width="1.6" marker-end="url(#arB7)"/>
+  <!-- Track 2 connectors (equalized 30px gaps) -->
+  <line x1="286" y1="197" x2="313" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
+  <line x1="488" y1="197" x2="515" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
+  <line x1="692" y1="197" x2="719" y2="197" stroke="#60A5FA" stroke-width="1.8" marker-end="url(#arB7)"/>
 
   <!-- Separate continuous animated pulses strictly on connectors (zero disjoint M jump!) -->
   <circle r="3.6" fill="#D4AF5E">
@@ -32,7 +32,7 @@
     <animate attributeName="opacity" values="0;1;0" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
   </circle>
   <circle r="3.8" fill="#60A5FA">
-    <animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite" path="M 800 118 L 800 143 L 202 143 L 202 165"/>
+    <animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite" path="M 800 118 L 800 143 L 197 143 L 197 165"/>
     <animate attributeName="opacity" values="0;1;1;0" dur="4.2s" begin="1.4s" repeatCount="indefinite"/>
   </circle>
 
@@ -59,27 +59,27 @@
   <text x="36" y="193" fill="#BFDBFE" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1">BUILD</text>
   <text x="36" y="209" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">pstack</text>
 
-  <!-- Track 2 Cards -->
+  <!-- Track 2 Cards (generous padding inside prove-it-works) -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
-    <rect x="108" y="168" width="188" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
+    <rect x="108" y="168" width="178" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
     <text x="124" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">tdd / arena</text>
     <text x="124" y="211" fill="#93C5FD" font-size="11">failing test first</text>
 
-    <rect x="330" y="168" width="180" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
-    <text x="346" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">implement</text>
-    <text x="346" y="211" fill="#93C5FD" font-size="11">isolated agent run</text>
+    <rect x="316" y="168" width="172" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
+    <text x="332" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">implement</text>
+    <text x="332" y="211" fill="#93C5FD" font-size="11">isolated agent run</text>
 
-    <rect x="544" y="168" width="180" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
-    <text x="560" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">unslop</text>
-    <text x="560" y="211" fill="#93C5FD" font-size="11">diff hygiene &amp; scope</text>
+    <rect x="518" y="168" width="174" height="58" rx="7" fill="#0C1C48" stroke="#2563EB" stroke-width="1.3"/>
+    <text x="534" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">unslop</text>
+    <text x="534" y="211" fill="#93C5FD" font-size="11">diff hygiene &amp; scope</text>
 
-    <rect x="758" y="168" width="164" height="58" rx="7" fill="#0F255F" stroke="#D4AF5E" stroke-width="1.6"/>
-    <text x="774" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">prove-it-works</text>
-    <text x="774" y="211" fill="#BFDBFE" font-size="11">CI · gitleaks · runtime</text>
+    <rect x="722" y="168" width="200" height="58" rx="7" fill="#0F255F" stroke="#D4AF5E" stroke-width="1.6"/>
+    <text x="738" y="192" fill="#F4F7FC" font-size="13" font-weight="bold">prove-it-works</text>
+    <text x="738" y="211" fill="#BFDBFE" font-size="11">CI · gitleaks · runtime</text>
   </g>
 
   <!-- Clean non-overlapping dashed feedback loop -->
-  <path d="M 840 226 L 840 256 L 202 256 L 202 230" fill="none" stroke="#D4AF5E" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arG7)"/>
+  <path d="M 822 226 L 822 256 L 197 256 L 197 230" fill="none" stroke="#D4AF5E" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#arG7)"/>
   <rect x="438" y="245" width="176" height="20" rx="4" fill="#07112B"/>
   <text x="526" y="259" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">fail → reopen on ticket</text>
 </svg>
